@@ -1,0 +1,30 @@
+.app {
+  font-family: Arial, sans-serif;
+  text-align: center;
+  padding: 2rem;
+}
+
+.header {
+  background-color: #61dafb;
+  color: white;
+  padding: 1rem;
+  border-radius: 8px;
+  margin-bottom: 2rem;
+}
+
+.item-list ul {
+  list-style: none;
+  padding: 0;
+}
+
+.list-item {
+  background-color: #f0f0f0;
+  margin: 0.5rem 0;
+  padding: 0.5rem;
+  border-radius: 5px;
+}
+
+.footer {
+  margin-top: 2rem;
+  color: #888;
+}
